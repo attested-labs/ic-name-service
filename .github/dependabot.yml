@@ -27,6 +27,8 @@ updates:
   # The canister workspace: canisters/names, built from the root
   # Cargo.lock, the input to the attested module hash.
   - package-ecosystem: cargo
+    assignees:
+      - DrJesseGlass
     directory: /
     schedule:
       interval: weekly
@@ -67,6 +69,8 @@ updates:
   # advisory against ic-agent or its tree matters here even though it
   # never touches the canister.
   - package-ecosystem: cargo
+    assignees:
+      - DrJesseGlass
     directory: /tools/verify
     schedule:
       interval: monthly
@@ -79,6 +83,8 @@ updates:
 
   # The workflows' actions: ci.yml and digest-hold-watch.yml run on them.
   - package-ecosystem: github-actions
+    assignees:
+      - DrJesseGlass
     directory: /
     schedule:
       interval: monthly
